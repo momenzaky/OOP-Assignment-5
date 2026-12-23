@@ -1,0 +1,9 @@
+﻿Build started at 5:35 PM...
+1>------ Build started: Project: OOP Assignment 3, Configuration: Debug Any CPU ------
+1>D:\Assigment\OOP Assigment\OOP Assignments\OOP Assignment 3\Models\DeliveryCenter.cs(48,40,48,45): warning CS8601: Possible null reference assignment.
+1>D:\Assigment\OOP Assigment\OOP Assignments\OOP Assignment 3\Program.cs(162,38,162,56): warning CS8600: Converting null literal or possible null value to non-nullable type.
+1>D:\Assigment\OOP Assigment\OOP Assignments\OOP Assignment 3\Models\DeliveryCenter.cs(91,36,91,40): warning CS8625: Cannot convert null literal to non-nullable reference type.
+1>D:\Assigment\OOP Assigment\OOP Assignments\OOP Assignment 3\Models\InternationalShipment.cs(45,16,45,37): warning CS8618: Non-nullable field 'destinationCountry' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+1>  OOP Assignment 3 -> D:\Assigment\OOP Assigment\OOP Assignments\OOP Assignment 3\bin\Debug\net9.0\OOP Assignment 3.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 5:35 PM and took 06.733 seconds ==========
